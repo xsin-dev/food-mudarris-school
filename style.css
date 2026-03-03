@@ -1,0 +1,114 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  min-width: 1440px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+.logo {
+  cursor: pointer;
+}
+
+.logo-image {
+  height: 45px;
+  width: 45px;
+}
+
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 100px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.link {
+  color: grey;
+  font-size: 16px;
+  font-family: sans-serif;
+}
+.link:hover {
+}
+
+.navbar {
+  gap: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.orange-btn {
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  padding: 15px 30px;
+  background-color: orange;
+  border: 1px solid orange;
+}
+
+.white-btn {
+  color: orange;
+  font-size: 16px;
+  border-radius: 5px;
+  padding: 15px 30px;
+  background-color: white;
+  border: 2px solid #dc770b24;
+}
+
+.hero {
+  height: calc(100vh - 100px);
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+}
+.hero-content {
+  width: 40%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.hero-text {
+  font-family: Philosopher;
+  font-weight: 700;
+  font-size: 48.83px;
+  line-height: 57.6px;
+  letter-spacing: 0%;
+}
+.hero-subtext {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-image img {
+  width: 800px;
+  object-fit: cover;
+}
