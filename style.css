@@ -4,16 +4,15 @@
   box-sizing: border-box;
 }
 .container {
-  min-width: 1440px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 0 60px;
 }
-button {
-  cursor: pointer;
-}
-
 a {
   text-decoration: none;
+}
+button {
+  cursor: pointer;
 }
 
 .logo {
@@ -111,4 +110,67 @@ a {
 .hero-image img {
   width: 800px;
   object-fit: cover;
+}
+
+.features {
+  padding: 100px 0;
+}
+
+.features-top {
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 16px;
+  color: #dc780b;
+  letter-spacing: 20%;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+
+.features-title {
+  font-weight: 700;
+  font-size: 31.25px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.features-cards {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  margin-top: 45px;
+}
+
+.features-card {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.features-card-image {
+  width: 45px;
+  height: 45px;
+}
+
+.features-card-title {
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.features-card-text {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
 }
